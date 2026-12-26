@@ -98,6 +98,7 @@ status = "read"
 featured = true
 rating = 5
 color = "#234a63"
+review = "book-reviews/marooned-in-realtime-vernor-vinge.md"
 
 [mostly-harmless]
 title = "Mostly Harmless"
