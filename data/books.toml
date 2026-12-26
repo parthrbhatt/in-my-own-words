@@ -1,0 +1,324 @@
+[2001-a-space-odyssey]
+title = "2001: A Space Odyssey"
+author = "Arthur C. Clarke"
+first_published = 1968
+status = "read"
+featured = true
+rating = 5
+color = "#23291f"
+
+[2010-odyssey-two]
+title = "2010: Odyssey Two"
+author = "Arthur C. Clarke"
+first_published = 1982
+status = "read"
+rating = 4
+color = "#6e2a1e"
+
+[a-brief-history-of-time]
+title = "A Brief History of Time"
+author = "Stephen Hawking"
+first_published = 1988
+status = "read"
+featured = true
+rating = 5
+color = "#1e3a5a"
+
+[angels-and-demons]
+title = "Angels & Demons"
+author = "Dan Brown"
+first_published = 2000
+status = "read"
+rating = 4
+color = "#7a2e22"
+
+[artemis]
+title = "Artemis"
+author = "Andy Weir"
+first_published = 2017
+status = "read"
+featured = true
+rating = 4
+color = "#26262a"
+
+[contact]
+title = "Contact"
+author = "Carl Sagan"
+first_published = 1985
+status = "read"
+featured = true
+rating = 5
+color = "#16283a"
+
+[deception-point]
+title = "Deception Point"
+author = "Dan Brown"
+first_published = 2001
+status = "read"
+rating = 3
+color = "#1d2433"
+
+[different-seasons]
+title = "Different Seasons"
+author = "Stephen King"
+first_published = 1982
+status = "read"
+featured = true
+rating = 5
+color = "#24403c"
+
+[digital-fortress]
+title = "Digital Fortress"
+author = "Dan Brown"
+first_published = 1998
+status = "read"
+rating = 2
+color = "#3b4f7a"
+
+[how-to-become-a-billionaire-by-selling-nothing]
+title = "How to Become a Billionaire by Selling Nothing"
+author = "Aditya Magal"
+status = "read"
+rating = 3
+color = "#c9652f"
+
+[life-the-universe-and-everything]
+title = "Life, the Universe and Everything"
+author = "Douglas Adams"
+first_published = 1982
+status = "read"
+rating = 4
+color = "#5f6b2a"
+
+[marooned-in-realtime]
+title = "Marooned in Realtime"
+author = "Vernor Vinge"
+first_published = 1986
+status = "read"
+featured = true
+rating = 5
+color = "#234a63"
+review = "book-reviews/marooned-in-realtime-vernor-vinge.md"
+
+[mostly-harmless]
+title = "Mostly Harmless"
+author = "Douglas Adams"
+first_published = 1992
+status = "read"
+rating = 3
+color = "#2f4a3d"
+
+[origin]
+title = "Origin"
+author = "Dan Brown"
+first_published = 2017
+status = "read"
+rating = 3
+color = "#1f4470"
+
+[pale-blue-dot]
+title = "Pale Blue Dot"
+author = "Carl Sagan"
+first_published = 1994
+status = "read"
+featured = true
+rating = 5
+color = "#151515"
+
+[prey]
+title = "Prey"
+author = "Michael Crichton"
+first_published = 2002
+status = "read"
+rating = 4
+color = "#e6dfd2"
+
+[project-hail-mary]
+title = "Project Hail Mary"
+author = "Andy Weir"
+first_published = 2021
+status = "read"
+color = "#a8862f"
+
+[randomize]
+title = "Randomize"
+author = "Andy Weir"
+first_published = 2019
+status = "read"
+rating = 3
+color = "#3a2468"
+
+[rich-dad-poor-dad]
+title = "Rich Dad Poor Dad"
+author = "Robert T. Kiyosaki"
+first_published = 1997
+status = "read"
+rating = 4
+color = "#5a3f6e"
+
+[sapiens]
+title = "Sapiens"
+author = "Yuval Noah Harari"
+first_published = 2011
+status = "read"
+featured = true
+rating = 5
+color = "#eae3cf"
+
+[so-long-and-thanks-for-all-the-fish]
+title = "So Long, and Thanks for All the Fish"
+author = "Douglas Adams"
+first_published = 1984
+status = "read"
+rating = 3
+color = "#1f4e5c"
+
+[stay-hungry-stay-foolish]
+title = "Stay Hungry Stay Foolish"
+author = "Rashmi Bansal"
+first_published = 2008
+status = "read"
+rating = 3
+color = "#e9e4d8"
+
+[swami-and-friends]
+title = "Swami and Friends"
+author = "R. K. Narayan"
+first_published = 1935
+status = "read"
+rating = 4
+color = "#8a7a4e"
+
+[the-alchemist]
+title = "The Alchemist"
+author = "Paulo Coelho"
+first_published = 1988
+status = "read"
+rating = 5
+color = "#d9c391"
+
+[the-da-vinci-code]
+title = "The Da Vinci Code"
+author = "Dan Brown"
+first_published = 2003
+status = "read"
+featured = true
+rating = 5
+color = "#8c2b22"
+
+[the-dhandho-investor]
+title = "The Dhandho Investor"
+author = "Mohnish Pabrai"
+first_published = 2007
+status = "read"
+featured = true
+rating = 4
+color = "#3a3220"
+
+[the-egg]
+title = "The Egg"
+author = "Andy Weir"
+first_published = 2009
+status = "read"
+rating = 5
+color = "#e4e6df"
+
+[the-eye-of-god]
+title = "The Eye of God"
+author = "James Rollins"
+first_published = 2013
+status = "read"
+rating = 3
+color = "#2b2b2e"
+
+[the-hitchhikers-guide-to-the-galaxy]
+title = "The Hitchhiker’s Guide to the Galaxy"
+author = "Douglas Adams"
+first_published = 1979
+status = "read"
+featured = true
+rating = 5
+color = "#2f5d5a"
+
+[the-martian]
+title = "The Martian"
+author = "Andy Weir"
+first_published = 2011
+status = "read"
+rating = 4
+color = "#b5562a"
+
+[the-peace-war]
+title = "The Peace War"
+author = "Vernor Vinge"
+first_published = 1984
+status = "read"
+rating = 4
+color = "#9a4a3a"
+
+[the-restaurant-at-the-end-of-the-universe]
+title = "The Restaurant at the End of the Universe"
+author = "Douglas Adams"
+first_published = 1980
+status = "read"
+rating = 4
+color = "#a8743a"
+
+[the-shining]
+title = "The Shining"
+author = "Stephen King"
+first_published = 1977
+status = "read"
+featured = true
+rating = 5
+color = "#4a5f66"
+
+[the-star]
+title = "The Star"
+author = "Arthur C. Clarke"
+first_published = 1955
+status = "read"
+rating = 5
+color = "#2f7096"
+
+[the-time-machine]
+title = "The Time Machine"
+author = "H. G. Wells"
+first_published = 1895
+status = "read"
+featured = true
+rating = 5
+color = "#2a5a86"
+
+[timeriders]
+title = "TimeRiders"
+author = "Alex Scarrow"
+first_published = 2010
+status = "read"
+rating = 4
+color = "#1c1c26"
+
+[who-moved-my-cheese]
+title = "Who Moved My Cheese?"
+author = "Spencer Johnson"
+first_published = 1998
+status = "read"
+rating = 3
+color = "#e8e2d4"
+
+[who-will-cry-when-you-die]
+title = "Who Will Cry When You Die?"
+author = "Robin Sharma"
+first_published = 1999
+status = "read"
+rating = 4
+color = "#d3a854"
+
+[zero-to-one]
+title = "Zero to One"
+author = "Peter Thiel"
+first_published = 2014
+status = "read"
+featured = true
+rating = 4
+color = "#c9973a"
