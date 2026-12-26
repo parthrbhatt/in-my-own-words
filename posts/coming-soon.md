@@ -6,6 +6,6 @@ tags = ["meta"]
 aliases = ["/posts/coming-online/", "/posts/2026/09/coming-online/"]
 +++
 
-This site is being setup as a place to share technical notes, projects, book reviews and lessons learned along the way.
+This site is being set up as a place to share technical notes, projects, book reviews and lessons learned along the way.
 
 Stay tuned !
