@@ -7,7 +7,7 @@ tags = ["meta", "internet-culture", "social-media", "ai"]
 
 Give any good corner of the web enough time and it turns into the same noisy machine.
 
-### The Great Feed-Fodder Gravity Well
+## The Great Feed-Fodder Gravity Well
 
 At some point, we had a place on the internet to share photos. As a hobbyist photographer, it was great to upload pictures to Flickr. You knew the person looking at them was interested and cared about lighting, framing, etc. Then Instagram ate Flickr's lunch. For a while, that was fine. You still had people posting photos. Gradually, it became a digital fridge magnet of your friends' vacations. Fast forward to today, and Instagram is mostly memes.
 
@@ -17,7 +17,7 @@ At some point, we had a place on the internet to talk about books. You'd enjoy s
 
 I can go on, but you notice the pattern. Different flavours, same recipe: feed fodder. Wait long enough and every quiet room turns into a blinking food court. Actually reading an essay takes effort. Reacting with a hot take takes half a second. When platforms optimise for attention velocity, feed fodder wins every single time.
 
-### And Then the Bots Crashed the Party
+## And Then the Bots Crashed the Party
 
 Everything you read thus far isn't new. The human shitposters are well understood. And at least they're real people behind the keyboard, procrastinating on their day job to make a joke.
 
@@ -27,7 +27,7 @@ We've basically automated pretending to care. One script posts something overly 
 
 When it gets that loud and fake, real people just leave. They head to private group chats and DMs, where nobody is performing for bots.
 
-### Remembering How to Have Fun Here
+## Remembering How to Have Fun Here
 
 To be clear, I'm not really against memes. I enjoy them too, sometimes a little too much. I also have nothing against AI agents. I personally use a lot of AI for work and play. And I am, for sure, not announcing a heroic digital detox. I still scroll the food court. I still laugh at a good meme and fall for outrage bait like everyone else.
 
