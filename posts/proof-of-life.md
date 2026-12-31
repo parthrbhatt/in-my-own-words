@@ -19,7 +19,7 @@ I can go on, but you notice the pattern. Different flavours, same recipe: feed f
 
 ### And Then the Bots Crashed the Party
 
-Everything you read thus far isn't new. The human shit-posters are well understood. And at least they're real people behind the keyboard, procrastinating on their day job to make a joke.
+Everything you read thus far isn't new. The human shitposters are well understood. And at least they're real people behind the keyboard, procrastinating on their day job to make a joke.
 
 The plot twist no one asked for is that now, it's often not even humans making the noise. Or laughing at it. The "dead internet" used to sound like a late-night conspiracy theory. Now it just feels like Tuesday. LLMs spit out content faster than anyone can consume it, and bot farms handle the applause.
 
@@ -33,7 +33,7 @@ To be clear, I'm not really against memes. I enjoy them too, sometimes a little 
 
 That said, I do miss what it felt like to share things on the internet when it was fun, before everything needed a hook or a strategy to appease a recommendation engine. That makes me want a small corner of the web where I can leave the porch light on and put things I actually made, simply because I enjoyed making them.
 
-So here it is. Consider this a housewarming. You're going to find here (un-niched, un-optimised, and blissfully free of any "smash that subscribe button" energy):
+So here it is. Consider this a housewarming. Here's what you'll find (un-niched, un-optimised, and blissfully free of any "smash that subscribe button" energy):
 
 * **Writing**: Essays, half-baked thoughts, tech observations, whatever rabbit hole got me this week.
 * **Projects**: Things I'm building, breaking, and occasionally fixing.
